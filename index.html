@@ -1,86 +1,17 @@
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Eclipse solar 2026 - Vigo</title>
-
-    <link
-      rel="stylesheet"
-      href="https://js.arcgis.com/4.34/esri/themes/dark/main.css"
-    />
-    <link rel="stylesheet" href="./style.css" />
-
-    <script src="https://js.arcgis.com/4.34/"></script>
-  </head>
-  <body>
-    <div id="viewDiv">
-      <div id="eclipseDimming" aria-hidden="true"></div>
-    </div>
-
-    <div id="eclipseOverlay" aria-hidden="true">
-      <svg
-        id="eclipseSvg"
-        viewBox="0 0 220 220"
-        role="img"
-        aria-label="Sol parcialmente eclipsado por la Luna"
-      >
-        <defs>
-          <radialGradient id="sunFill" cx="45%" cy="40%" r="62%">
-            <stop offset="0%" stop-color="#fffef0" />
-            <stop offset="52%" stop-color="#ffe37a" />
-            <stop offset="100%" stop-color="#ffad24" />
-          </radialGradient>
-
-          <filter id="solarGlow" x="-80%" y="-80%" width="260%" height="260%">
-            <feGaussianBlur stdDeviation="12" result="softGlow" />
-            <feColorMatrix
-              in="softGlow"
-              type="matrix"
-              values="1 0 0 0 1
-                      0 0.78 0 0 0.62
-                      0 0 0.18 0 0.05
-                      0 0 0 0.85 0"
-            />
-            <feMerge>
-              <feMergeNode />
-              <feMergeNode in="SourceGraphic" />
-            </feMerge>
-          </filter>
-        </defs>
-
-        <circle class="sun-halo" cx="110" cy="110" r="72" />
-        <circle class="sun-disc" cx="110" cy="110" r="54" />
-        <circle id="moonDisc" class="moon-disc" cx="110" cy="110" r="54" />
-      </svg>
-    </div>
-    <aside id="infoPanel" aria-label="Información del eclipse">
-      <div class="panel-title">Eclipse solar</div>
-      <dl>
-        <div>
-          <dt>Eclipse</dt>
-          <dd id="obscurationValue">99.1%</dd>
-        </div>
-        <div>
-          <dt>Azimut</dt>
-          <dd id="azimuthValue">279°</dd>
-        </div>
-        <div>
-          <dt>Elevación</dt>
-          <dd id="elevationValue">12°</dd>
-        </div>
-        <div>
-          <dt>Hora</dt>
-          <dd id="timeValue">20:30:10</dd>
-        </div>
-      </dl>
-    </aside>
-
-    <script src="./main.js"></script>
-  </body>
-</html>
-
-
-
-
-
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>El gemelo digital portuario · ATPYC Vigo 2026</title>
+<link rel="stylesheet" href="ponencia.css">
+<body><main id="home">
+<header><strong><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#ffca31"/><path d="M1 22Q14 8 39 16Q40 35 21 39Q4 38 1 22" fill="#078fc4"/><path d="M2 25Q17 14 39 19Q37 39 19 39Q5 37 2 25" fill="#063774"/></svg> ATPYC <small>Jóvenes Profesionales</small></strong><button class="outline" onclick="catalog()">☷ &nbsp; Índice</button></header>
+<section class="hero"><div class="over">XXII Jornadas Técnicas &nbsp; / &nbsp; Vigo &nbsp; · &nbsp; 12 junio 2026</div>
+<h1>El gemelo digital<br><em>portuario</em></h1><p>y el valor de la variable espacial</p><div class="author">Raúl Martínez Fernández · Esri España</div>
+<div class="actions"><a class="primary" href="#1">Iniciar presentación &nbsp; →</a><a class="more" href="#25">Explorar el eclipse 3D ↗</a></div></section>
+<section class="chapters"><div class="line"><h2>Explora por capítulos</h2><button onclick="catalog()">Ver las 30 diapositivas →</button></div><div id="cards"></div></section><section class="about"><h2>Sobre la ponencia</h2><p>¿Dónde puede atracar un buque y cómo afecta esa decisión a las operaciones del muelle? Un gemelo digital portuario reúne infraestructuras, movimientos y condiciones ambientales en un mismo mapa. La posición de cada elemento permite relacionar lo que ocurre en tierra y en el agua, comparar escenarios y explicar las decisiones.</p><p><a href="https://atpyc.com/eventos/xxii-jornadas-tecnicas-de-jovenes-profesionales-de-la-atpyc/" target="_blank" rel="noopener">XXII Jornadas Técnicas de Jóvenes Profesionales de la ATPYC ↗</a><br>Autoridad Portuaria de Vigo · 11 y 12 de junio de 2026</p><h2>Referencias de la ponencia</h2><ul><li><a href="https://www.youtube.com/watch?v=nlhktF5zj6c&t=79s" target="_blank" rel="noopener">Geospatial Digital Twins: PortCoast (Vietnam) ↗</a></li><li><a href="https://arcg.is/WLXH10" target="_blank" rel="noopener">Maximizing Hydrospatial Data for Port Operations: Port of Tuxpan (Mexico) ↗</a></li><li><a href="https://taa.io/projects/optics/" target="_blank" rel="noopener">Active Digital Twin for Port Operations: Port of Corpus Christi (USA) ↗</a></li><li><a href="https://www.youtube.com/watch?v=tdwQ1SwLU8c" target="_blank" rel="noopener">A Digital Twin of Port Operations: Fremantle Ports (Australia) ↗</a></li><li><a href="https://www.esri.com/about/newsroom/blog/singapore-jurong-port-jpglass-digital-twin" target="_blank" rel="noopener">Jurong Port Digital Twin (Singapur) ↗</a></li><li><a href="https://www.youtube.com/watch?v=GectkAOwBWE" target="_blank" rel="noopener">Port of Rotterdam Smart Container (Países Bajos) ↗</a></li></ul></section></main>
+<section id="viewer" hidden>
+<nav><a href="#" aria-label="Volver a la portada">← <b>Portada</b></a><span id="chapter"></span><button onclick="catalog()">☷ Índice</button><button id="full" title="Pantalla completa (F)" aria-label="Pantalla completa">⛶</button></nav>
+<div id="stage"><img id="slide" alt=""><video id="film" controls playsinline hidden></video></div>
+<div class="caption"><strong id="topic" aria-live="polite"></strong><div id="tools"></div></div>
+<footer><button id="prev" aria-label="Anterior">←</button><span id="count"></span><input id="seek" aria-label="Diapositiva" type="range" min="1" max="30" value="1"><button id="next" aria-label="Siguiente">→</button></footer>
+</section>
+<dialog id="indexBox"><div class="line"><h2>Índice</h2><button onclick="indexBox.close()" aria-label="Cerrar">✕</button></div><div id="grid"></div></dialog>
+<dialog id="mapBox"><div class="line"><a id="external" target="_blank" rel="noopener">Abrir en otra pestaña ↗</a><button onclick="mapBox.close()" aria-label="Cerrar mapa">✕</button></div><iframe title="Eclipse de Vigo en 3D" allowfullscreen></iframe></dialog>
+<script src="app.js"></script></body></html>

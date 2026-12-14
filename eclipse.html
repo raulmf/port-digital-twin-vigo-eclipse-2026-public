@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eclipse solar 2026 - Vigo</title>
+
+    <link
+      rel="stylesheet"
+      href="https://js.arcgis.com/4.34/esri/themes/dark/main.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+
+    <script src="https://js.arcgis.com/4.34/"></script>
+  </head>
+  <body>
+    <div id="viewDiv">
+      <div id="eclipseDimming" aria-hidden="true"></div>
+    </div>
+
+    <div id="eclipseOverlay" aria-hidden="true">
+      <svg
+        id="eclipseSvg"
+        viewBox="0 0 220 220"
+        role="img"
+        aria-label="Sol parcialmente eclipsado por la Luna"
+      >
+        <defs>
+          <radialGradient id="sunFill" cx="45%" cy="40%" r="62%">
+            <stop offset="0%" stop-color="#fffef0" />
+            <stop offset="52%" stop-color="#ffe37a" />
+            <stop offset="100%" stop-color="#ffad24" />
+          </radialGradient>
+
+          <filter id="solarGlow" x="-80%" y="-80%" width="260%" height="260%">
+            <feGaussianBlur stdDeviation="12" result="softGlow" />
+            <feColorMatrix
+              in="softGlow"
+              type="matrix"
+              values="1 0 0 0 1
+                      0 0.78 0 0 0.62
+                      0 0 0.18 0 0.05
+                      0 0 0 0.85 0"
+            />
+            <feMerge>
+              <feMergeNode />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+        </defs>
+
+        <circle class="sun-halo" cx="110" cy="110" r="72" />
+        <circle class="sun-disc" cx="110" cy="110" r="54" />
+        <circle id="moonDisc" class="moon-disc" cx="110" cy="110" r="54" />
+      </svg>
+    </div>
+    <aside id="infoPanel" aria-label="Información del eclipse">
+      <div class="panel-title">Eclipse solar</div>
+      <dl>
+        <div>
+          <dt>Eclipse</dt>
+          <dd id="obscurationValue">99.1%</dd>
+        </div>
+        <div>
+          <dt>Azimut</dt>
+          <dd id="azimuthValue">279°</dd>
+        </div>
+        <div>
+          <dt>Elevación</dt>
+          <dd id="elevationValue">12°</dd>
+        </div>
+        <div>
+          <dt>Hora</dt>
+          <dd id="timeValue">20:30:10</dd>
+        </div>
+      </dl>
+    </aside>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
+
+
+
+
+

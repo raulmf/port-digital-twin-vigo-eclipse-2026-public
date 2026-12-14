@@ -1,19 +1,28 @@
-# Eclipse solar de 2026 en Vigo
+# El gemelo digital portuario y el valor de la variable espacial
 
-[**Abrir la aplicación 3D**](https://raulmf.github.io/eclipse-vigo/)
+**Raúl Martínez Fernández · Esri España**  
+[XXII Jornadas Técnicas de Jóvenes Profesionales de la ATPYC](https://atpyc.com/eventos/xxii-jornadas-tecnicas-de-jovenes-profesionales-de-la-atpyc/) · Autoridad Portuaria de Vigo · 11 y 12 de junio de 2026.
 
-Explora cómo se veía el cielo desde distintos puntos de Vigo durante el eclipse del 12 de agosto de 2026. Selecciona una vista de la escena o mueve la cámara hacia el oeste para situar el Sol respecto a los edificios.
+[Ver la presentación](https://raulmf.github.io/atpyc/) · [Explorar el eclipse de Vigo en 3D](https://raulmf.github.io/atpyc/eclipse.html)
 
-La simulación representa el máximo local a las **20:30:10** (hora peninsular de verano), con un azimut de 279°, una elevación de 12° y un 99,1 % del disco solar cubierto. El Sol y la Luna se dibujan mediante una superposición SVG. Es una aproximación visual a un instante fijo, sin cálculo de efemérides en tiempo real.
+¿Dónde puede atracar un buque y cómo afecta esa decisión a las operaciones del muelle? Un gemelo digital portuario reúne infraestructuras, movimientos y condiciones ambientales en un mismo mapa. La posición de cada elemento permite relacionar lo que ocurre en tierra y en el agua, comparar escenarios y explicar las decisiones.
 
-## Datos y requisitos
+## Recorrido
 
-Se necesita conexión a internet y un navegador compatible con WebGL 2. La aplicación carga ArcGIS Maps SDK for JavaScript 4.34 desde el CDN de Esri y consulta la [escena web de ArcGIS Online](https://www.arcgis.com/home/item.html?id=792255e99a4949dcb2ea3ac3b1400db9), los [puntos de observación](https://tiles.arcgis.com/tiles/CQghJ1IcnV6WlQrf/arcgis/rest/services/Puntos_Observacion_Eclipse/SceneServer) y los [edificios de Vigo](https://services9.arcgis.com/ss3qikvq575kYKRJ/arcgis/rest/services/Edificios_3D_de_Vigo_en_vectorial/SceneServer). La disponibilidad y los permisos de estos recursos dependen de sus propietarios. Este repositorio no incluye una copia de los datos.
+1. [El gemelo digital](https://raulmf.github.io/atpyc/#1)
+2. [Operaciones portuarias](https://raulmf.github.io/atpyc/#6)
+3. [Datos y predicción](https://raulmf.github.io/atpyc/#13)
+4. [Agentes e IA](https://raulmf.github.io/atpyc/#16)
+5. [Eclipse en Vigo](https://raulmf.github.io/atpyc/#25)
 
-## Ejecución local
+Las seis referencias de la ponencia se pueden consultar al pie de la portada.
 
-Desde la carpeta del proyecto, con Python 3 instalado, ejecuta `python -m http.server 8000 --bind 127.0.0.1` y abre [localhost:8000](http://localhost:8000). No hay que compilar la aplicación.
+## Uso
 
-## Publicación y mantenimiento
+Usa las flechas o desliza el dedo para avanzar. Pulsa I para abrir el índice y F para ver la presentación a pantalla completa. La diapositiva 15 incluye dos vídeos independientes.
 
-GitHub Pages publica la raíz de la rama `main` de este repositorio. La interfaz se define en `index.html`, los estilos en `style.css` y la escena y la simulación en `main.js`. Para actualizar la web, revisa y publica aquí los cambios de esos tres archivos. Las actualizaciones del proyecto de desarrollo no se sincronizan automáticamente. Todo el contenido publicado es público. Mantén las credenciales fuera del código.
+## Mantenimiento
+
+GitHub Pages sirve la raíz de main. El visor usa index.html, ponencia.css, app.js, slides y media. Las 30 diapositivas son imágenes fijas con 22 clips bajo demanda. La simulación del eclipse utiliza eclipse.html, main.js y style.css. Necesita WebGL 2 y acceso a ArcGIS Online. Representa un instante fijo del 12 de agosto de 2026 mediante una superposición SVG.
+
+Para ejecutar el sitio en local, usa `python -m http.server 8000 --bind 127.0.0.1` y abre http://localhost:8000/.
