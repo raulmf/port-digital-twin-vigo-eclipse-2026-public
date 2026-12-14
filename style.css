@@ -1,0 +1,239 @@
+html,
+body,
+#viewDiv {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #080b10;
+  font-family:
+    Avenir Next,
+    Avenir,
+    Segoe UI,
+    sans-serif;
+}
+
+#viewDiv {
+  position: absolute;
+  inset: 0;
+}
+
+
+#viewDiv canvas {
+  filter: brightness(var(--scene-brightness, 1)) saturate(var(--scene-saturation, 1)) contrast(var(--scene-contrast, 1));
+}
+
+#viewDiv .esri-ui,
+#viewDiv .esri-ui-corner,
+#viewDiv .esri-ui-inner-container {
+  z-index: 30 !important;
+}
+
+#eclipseDimming {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: var(--eclipse-dim-opacity, 0);
+  background: radial-gradient(circle at var(--sun-screen-x, 50%) var(--sun-screen-y, 18%), rgba(150, 126, 88, 0.18) 0, rgba(92, 70, 45, 0.52) 42%, rgba(38, 28, 20, 0.72) 100%);
+  mix-blend-mode: multiply;
+  transition: opacity 240ms ease-out;
+}
+.eclipse-lighting-button.esri-widget--button {
+  color: #f3f4f6;
+  background: #24282d;
+}
+
+.eclipse-lighting-button.esri-widget--button:hover,
+.eclipse-lighting-button.esri-widget--button:focus {
+  background: #30353b;
+}
+
+.eclipse-lighting-button.is-active {
+  color: #16181c;
+  background: #d7c8b8;
+}
+
+.eclipse-lighting-button svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+#eclipseOverlay {
+  position: fixed;
+  left: 50%;
+  top: 22%;
+  width: clamp(42px, 4.8vw, 62px);
+  aspect-ratio: 1;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  opacity: 0;
+  transition: opacity 160ms ease-out;
+}
+
+#eclipseSvg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.sun-halo {
+  fill: rgba(255, 229, 153, 0.24);
+  filter: url("#solarGlow");
+}
+
+.sun-disc {
+  fill: url("#sunFill");
+  filter: url("#solarGlow");
+  stroke: rgba(255, 255, 222, 0.88);
+  stroke-width: 2.5;
+}
+
+.moon-disc {
+  fill: #020202;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.95));
+}
+
+
+#infoPanel {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  z-index: 6;
+  width: 210px;
+  box-sizing: border-box;
+  padding: 14px 16px 16px;
+  color: #f5f7fb;
+  background: rgba(10, 15, 22, 0.76);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(12px);
+}
+
+.panel-title {
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+dl {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+dl > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+dt {
+  color: rgba(235, 240, 247, 0.72);
+  font-size: 13px;
+}
+
+dd {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.slides-panel {
+  width: 280px;
+  max-height: min(440px, calc(100vh - 120px));
+  overflow: auto;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.slides-panel__title {
+  margin: 2px 4px 10px;
+  color: #263545;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.slides-panel__empty {
+  padding: 10px 4px;
+  color: #536170;
+  font-size: 13px;
+}
+
+.slides-panel__item {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 58px;
+  margin: 0 0 8px;
+  padding: 6px;
+  border: 1px solid rgba(110, 126, 145, 0.28);
+  border-radius: 6px;
+  background: #fff;
+  color: #1f2d3a;
+  cursor: pointer;
+  text-align: left;
+}
+
+.slides-panel__item:hover,
+.slides-panel__item:focus {
+  border-color: #0079c1;
+  outline: none;
+}
+
+.slides-panel__item--active {
+  opacity: 0.72;
+}
+
+.slides-panel__thumbnail {
+  width: 72px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #dde4eb;
+}
+
+.slides-panel__label {
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+@media (max-width: 640px) {
+  
+#eclipseOverlay {
+    width: 46px;
+  }
+
+  
+#infoPanel {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    width: auto;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
