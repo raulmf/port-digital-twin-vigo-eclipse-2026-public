@@ -4,3 +4,6 @@
 @media(max-height:500px){nav,footer{min-height:32px}#viewer button,#tools>*{padding:4px;font-size:14px}.caption{padding:3px 0}#topic{font-size:13px}}
 
 .hero p{margin-bottom:10px}.author{margin-bottom:24px;font-weight:600}.about{padding:42px 6vw;background:white;line-height:1.65}.about p{max-width:76ch}.about h2{margin-top:24px}.about a{color:#006582}.about ul{padding-left:20px}.about li{padding:5px 0}
+
+.tour{display:grid;grid-template-columns:2fr 3fr;gap:4vw;align-items:center;padding:38px 6vw;background:#092949;color:white;line-height:1.55}.tour h2{line-height:1.2}.tour video{width:100%;aspect-ratio:16/9;border-radius:8px;background:#081a2b}.tour a{color:#8ce3ed;text-decoration:underline}.tour a:hover{color:white}
+@media(max-width:800px){.tour{grid-template-columns:1fr}}

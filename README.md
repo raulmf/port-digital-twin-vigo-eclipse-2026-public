@@ -11,6 +11,12 @@ Where can a ship berth, and how will that choice affect work on the quay? The sl
 
 ## Where could people see the 2026 solar eclipse in Vigo?
 
+[**Watch the 72-second walkthrough**](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.mp4) · [Download English subtitles](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.srt)
+
+[![Street-level view of green and red observation points in Vigo](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.jpg)](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/media/Vigo-eclipse.mp4)
+
+The video follows the three bookmarks and pans across the street and waterfront. Green dots mark clear sightlines to the Sun. Red dots mark blocked views. The walkthrough includes English narration and on-screen captions.
+
 We built a 3D digital twin of Vigo to compare viewing locations for the **12 August 2026 solar eclipse**. At the local maximum, the Sun was just 12° above the horizon at an azimuth of 279°. A building or a ridge to the west could block the view even when a nearby street had a clear sightline.
 
 [Open the eclipse viewer](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/eclipse.html), choose a saved viewpoint in **Marcadores de escena** (scene bookmarks), then select **Eclipsar el Sol** (show the eclipse). Compare the street and waterfront views. The observation layer distinguishes locations with a clear line of sight from those where the model predicts an obstruction.

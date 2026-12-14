@@ -1,0 +1,40 @@
+1
+00:00:00,200 --> 00:00:05,900
+Where in Vigo could you see the solar eclipse on August twelfth, twenty twenty-six?
+
+2
+00:00:06,200 --> 00:00:13,400
+At the local maximum, the Sun was just twelve degrees above the horizon. A single building could block the view.
+
+3
+00:00:13,700 --> 00:00:18,900
+Open the bookmarks and choose Puerta del Sol to see the street from ground level.
+
+4
+00:00:19,200 --> 00:00:26,400
+Each dot marks a viewing position. Green means the Sun is visible. Red means the view is blocked.
+
+5
+00:00:26,700 --> 00:00:34,400
+As we pan along the street, notice how close the red and green points are. Even crossing the street can change the view.
+
+6
+00:00:34,700 --> 00:00:41,900
+Switch on the eclipse to see the scene darken. The brighter green dots make the clear sightlines easier to spot.
+
+7
+00:00:42,200 --> 00:00:46,900
+Choose the Edificio Sesions bookmark to compare the waterfront.
+
+8
+00:00:47,200 --> 00:00:54,900
+Look at the red dots beside the building. As we pan along the waterfront, we find a larger group of green points.
+
+9
+00:00:55,200 --> 00:01:01,400
+For a clearer view, look for a group of green points and check what lies between them and the Sun.
+
+10
+00:01:01,700 --> 00:01:11,900
+Back above Vigo, the eclipse appears low over the bay. The model shows where the view was clear of obstacles. Clouds could still affect visibility.
+
