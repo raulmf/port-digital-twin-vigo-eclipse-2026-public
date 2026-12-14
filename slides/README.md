@@ -1,0 +1,1 @@
+30 diapositivas en formato JPEG y sus miniaturas con prefijo t.
