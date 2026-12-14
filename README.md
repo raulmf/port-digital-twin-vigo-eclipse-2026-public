@@ -1,28 +1,36 @@
-# El gemelo digital portuario y el valor de la variable espacial
+# Port digital twins and the value of spatial information
+
+[View the slides in Spanish](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/) · [Explore the Vigo eclipse in 3D](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/eclipse.html)
 
 **Raúl Martínez Fernández · Esri España**  
-[XXII Jornadas Técnicas de Jóvenes Profesionales de la ATPYC](https://atpyc.com/eventos/xxii-jornadas-tecnicas-de-jovenes-profesionales-de-la-atpyc/) · Autoridad Portuaria de Vigo · 11 y 12 de junio de 2026.
+Presented at the [22nd ATPYC Technical Conference for Young Professionals](https://atpyc.com/eventos/xxii-jornadas-tecnicas-de-jovenes-profesionales-de-la-atpyc/), hosted by the Port Authority of Vigo on 11–12 June 2026.
 
-[Ver la presentación](https://raulmf.github.io/atpyc/) · [Explorar el eclipse de Vigo en 3D](https://raulmf.github.io/atpyc/eclipse.html)
+## What the slides demonstrate
 
-¿Dónde puede atracar un buque y cómo afecta esa decisión a las operaciones del muelle? Un gemelo digital portuario reúne infraestructuras, movimientos y condiciones ambientales en un mismo mapa. La posición de cada elemento permite relacionar lo que ocurre en tierra y en el agua, comparar escenarios y explicar las decisiones.
+Where can a ship berth, and how will that choice affect work on the quay? The slides show how port teams can answer questions like this by bringing vessel movements, infrastructure and environmental conditions together on a map. The examples connect day-to-day operations with longer-term decisions, such as where sediment may accumulate and when to plan dredging.
 
-## Recorrido
+## Where could people see the 2026 solar eclipse in Vigo?
 
-1. [El gemelo digital](https://raulmf.github.io/atpyc/#1)
-2. [Operaciones portuarias](https://raulmf.github.io/atpyc/#6)
-3. [Datos y predicción](https://raulmf.github.io/atpyc/#13)
-4. [Agentes e IA](https://raulmf.github.io/atpyc/#16)
-5. [Eclipse en Vigo](https://raulmf.github.io/atpyc/#25)
+We built a 3D digital twin of Vigo to compare viewing locations for the **12 August 2026 solar eclipse**. At the local maximum, the Sun was just 12° above the horizon at an azimuth of 279°. A building or a ridge to the west could block the view even when a nearby street had a clear sightline.
 
-Las seis referencias de la ponencia se pueden consultar al pie de la portada.
+[Open the eclipse viewer](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/eclipse.html), choose a saved viewpoint in **Marcadores de escena** (scene bookmarks), then select **Eclipsar el Sol** (show the eclipse). Compare the street and waterfront views. The observation layer distinguishes locations with a clear line of sight from those where the model predicts an obstruction.
 
-## Uso
+The simulation shows one instant, 20:30:10 local time, with approximately 99.1% of the solar disk covered. It evaluates geometry at that moment. It does not account for cloud cover or rank sites by accessibility.
 
-Usa las flechas o desliza el dedo para avanzar. Pulsa I para abrir el índice y F para ver la presentación a pantalla completa. La diapositiva 15 incluye dos vídeos independientes.
+## Presentation guide
 
-## Mantenimiento
+| Slides | Topic |
+| --- | --- |
+| [1–5](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/#1) | What a geospatial digital twin represents and how it evolves |
+| [6–12](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/#6) | Port operations, vessel tracking and connected equipment |
+| [13–15](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/#13) | Weather, tides, nautical charts and sediment forecasts |
+| [16–24](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/#16) | AI agents, map queries and environmental indicators |
+| [25–30](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/#25) | Comparing eclipse sightlines across Vigo |
 
-GitHub Pages sirve la raíz de main. El visor usa index.html, ponencia.css, app.js, slides y media. Las 30 diapositivas son imágenes fijas con 22 clips bajo demanda. La simulación del eclipse utiliza eclipse.html, main.js y style.css. Necesita WebGL 2 y acceso a ArcGIS Online. Representa un instante fijo del 12 de agosto de 2026 mediante una superposición SVG.
+The slides, videos and web interfaces are in Spanish. Use the arrow keys or swipe to navigate. Press **I** for the slide index and **F** for full screen. Slide 15 has separate videos for bathymetry and indicators. The six references appear at the bottom of the [home page](https://raulmf.github.io/port-digital-twin-vigo-eclipse-2026-public/).
 
-Para ejecutar el sitio en local, usa `python -m http.server 8000 --bind 127.0.0.1` y abre http://localhost:8000/.
+## Run locally
+
+From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and open [localhost:8000](http://localhost:8000/). The eclipse viewer requires WebGL 2 and internet access to ArcGIS Online.
+
+GitHub Pages publishes the root of `main`. The presentation uses `index.html`, `ponencia.css`, `app.js`, [30 slide images](slides/) and [22 video clips](media/). The eclipse viewer uses `eclipse.html`, `main.js` and `style.css` to project the Sun and Moon over the 3D scene using SVG.
